@@ -28,6 +28,10 @@ function mostrarDia() {
         case 8:
             dia = "Festivo";
             break;
+
+        case 9:
+            dia = "dia1213";
+            break;
         default:
             dia = "Número inválido. Ingresa un valor del 1 al 7.";
     }
